@@ -34,7 +34,7 @@ This application is intended to allow data to be easily collected, graphed, and 
   This is code written by the developers of a database which allows other app developers to easily download and reference their data. Although it still can be possible to obtain data from a website which does not have an API, using APIs allows for apps to be developed more quickly. 
 
 ### App Structure 
-<a name="key_terms"/>
+<a name="app_structure"/>
 
 #### Front-end 
 * HTML, CSS, Javascript
