@@ -1,7 +1,7 @@
 
 ## Overview
 
-This application is intended to allow data to be easily collected, graphed, and analyzed from online databases such as the Federal Reserve website.This guide provides a top level overview of the technology underlying the data tracking app. The actual app files are private for security reasons and can be accessed by first creating a GitHub account. 
+This application is intended to allow data to be easily collected, graphed, and analyzed from online databases such as the Federal Reserve website. This guide provides a top-level overview of the technology underlying the app, as well as a road map for the app's development. The actual app files are private for security reasons and can be accessed by first creating a GitHub account. 
 
 ## Table of Contents
 
