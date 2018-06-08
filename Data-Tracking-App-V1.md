@@ -38,7 +38,7 @@ This application is intended to allow data to be easily collected, graphed, and 
 
 #### Front-end 
 * HTML, CSS, Javascript
-* "Bokeh", which is a graph visualization tool which allows us to graph data from the server onto the front-end for the type of high-quality visualizations one may see in software like Tableau. 
+* "Bokeh", which is a graph visualization tool built from Javascript which allows us to graph data from the server onto the front-end for the type of high-quality visualizations one may see in software like Tableau. 
 
 #### Back-end
 * Python version 3.6.5. This is used to write the code needed to analyze the data on the server. 
