@@ -54,9 +54,9 @@ This application is intended to allow data to be easily collected, graphed, and 
 ### Access
   The app will be accessible in two ways. 
 
-####Website Access: This does not require any software to be downloaded and does not require any programming knowledge. The app itself will have functionality which allows you to automatically create a graph referencing a data source online, so that the website can be modified as necessary without needing to do any programming. 
+#### Website Access: This does not require any software to be downloaded and does not require any programming knowledge. The app itself will have functionality which allows you to automatically create a graph referencing a data source online, so that the website can be modified as necessary without needing to do any programming. 
 
-####Python Server Access: This requires Python, Atom, Github, and SQLite to be downloaded, as well as a few additional programs which will be outlined in a more detailed technical guide. This access method allows changes to be made in the app's code. I will provide a detailed guide on how to do this during a later stage of the app (so that it is relevant, as the app is likely to change substantially during its early development phases). 
+#### Python Server Access: This requires Python, Atom, Github, and SQLite to be downloaded, as well as a few additional programs which will be outlined in a more detailed technical guide. This access method allows changes to be made in the app's code. I will provide a detailed guide on how to do this during a later stage of the app (so that it is relevant, as the app is likely to change substantially during its early development phases). 
 
 ### Current Progress 
 <a name="now"/>
