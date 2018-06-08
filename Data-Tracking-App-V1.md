@@ -64,7 +64,7 @@ This application is intended to allow data to be easily collected, graphed, and 
 <a name="now"/>
 
 * App can receive and graph live data from any source on the St. Louis Fed website (fred.stlouisfed.org).  
-* App allows you to add and graph an additional data source from the St. Louis Fed Website simply by copying and pasting the API key from the desired data source on fred.stlouisfed.org into a submit section on the website. No coding is required for this and the graph is generated automatically at the click of a button. 
+* App allows you to add and graph any additional data source from the St. Louis Fed Website simply by copying and pasting the API key from the desired data source on fred.stlouisfed.org into a submit section on the website. No coding is required for this and the graph is generated automatically at the click of a button. 
 
 ### Planned Features 
 <a name="next"/>
