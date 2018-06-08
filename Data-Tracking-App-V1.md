@@ -54,17 +54,21 @@ This application is intended to allow data to be easily collected, graphed, and 
 ### Access
   The app will be accessible in two ways. 
 
-#### Website Access: This does not require any software to be downloaded and does not require any programming knowledge. The app itself will have functionality which allows you to automatically create a graph referencing a data source online, so that the website can be modified as necessary without needing to do any programming. 
+#### Website Access
+ This does not require any software to be downloaded and does not require any programming knowledge. The app itself will have functionality which allows you to automatically create a graph referencing a data source online, so that the website can be modified as necessary without needing to do any programming. 
 
-#### Python Server Access: This requires Python, Atom, Github, and SQLite to be downloaded, as well as a few additional programs which will be outlined in a more detailed technical guide. This access method allows changes to be made in the app's code. I will provide a detailed guide on how to do this during a later stage of the app (so that it is relevant, as the app is likely to change substantially during its early development phases). 
+#### Python Server Access
+ This requires Python, Atom, Github, and SQLite to be downloaded, as well as a few additional programs which will be outlined in a more detailed technical guide. This access method allows changes to be made in the app's code. I will provide a detailed guide on how to do this during a later stage of the app (so that it is relevant, as the app is likely to change substantially during its early development phases). 
 
 ### Current Progress 
 <a name="now"/>
-* App can receive and graph live data from any source on the St. Louis Fed website (fred.stlouisfed.org). 
+
+* App can receive and graph live data from any source on the St. Louis Fed website (fred.stlouisfed.org).*  
 * App allows you to add and graph an additional data source from the St. Louis Fed Website simply by copying and pasting the API key from the desired data source on fred.stlouisfed.org into a submit section on the website. No coding is required for this and the graph is generated automatically at the click of a button. 
 
 ### Planned Features 
 <a name="next"/>
+
 * Allow user to upload, graph, and analyze Excel files. 
 * Allow user to automatically graph data from any API (not just the St. Louis Fed) simply by submitting the API key on the website, without needing to do any coding. 
 * Allow user to write in custom formulas on the website to track specific aspects of the data (creating custom ratios, indicators, etc...) 
