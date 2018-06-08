@@ -5,11 +5,11 @@ This application is intended to allow data to be easily collected, graphed, and 
 
 ## Table of Contents
 
-[Key Terms](#key_terms)  
-[App Structure](#app_structure)
-[How to Access the App](#how) 
-[Current Progress](#now)
-[Planned Features](#next) 
+* [Key Terms](#key_terms)  
+* [App Structure](#app_structure)
+* [How to Access the App](#how) 
+* [Current Progress](#now)
+* [Planned Features](#next) 
 
 
 ### Key Terms
